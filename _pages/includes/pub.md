@@ -2,6 +2,17 @@
 <h2 class="hp-h2">Publications <span class="hp-h2__aside"><span>&dagger; equal contribution</span><span>* corresponding author</span></span></h2>
 
 <div class="hp-year">
+<span class="hp-year__label">2027</span>
+<ol class="hp-papers">
+  <li class="hp-paper">
+    <span class="hp-paper__title">AgentAntibody: An Adaptive Immune System for Defending LLM Agents against Prompt Injection</span>
+    <p class="hp-paper__authors"><span class="hp-me">Shihao Weng</span>, Yang Feng*, Xiaofei Xie, Jiongchi Yu</p>
+    <p class="hp-paper__meta"><span class="hp-venue">AAAI 2027</span><span class="hp-venue__full">AAAI Conference on Artificial Intelligence</span><span class="hp-paper__links"><a href="https://arxiv.org/abs/2608.04053" rel="external"><i class="fas fa-file-alt" aria-hidden="true"></i>paper</a></span></p>
+  </li>
+</ol>
+</div>
+
+<div class="hp-year">
 <span class="hp-year__label">2026</span>
 <ol class="hp-papers">
   <li class="hp-paper">
@@ -33,11 +44,6 @@
     <span class="hp-paper__title">When Code Becomes an LLM Call: An Empirical Study of Call-Site Contracts in Agentic Systems</span>
     <p class="hp-paper__authors"><span class="hp-me">Shihao Weng</span>&dagger;, Longtian Wang&dagger;, Yang Feng*, Mingfei Cheng, Jia Liu, Chao Shen, He Ye, Federica Sarro, Xiaofei Xie</p>
     <p class="hp-paper__meta"><span class="hp-venue hp-venue--preprint">arXiv preprint</span><span class="hp-paper__links"><a href="https://arxiv.org/abs/2610.24545" rel="external"><i class="fas fa-file-alt" aria-hidden="true"></i>paper</a></span></p>
-  </li>
-  <li class="hp-paper">
-    <span class="hp-paper__title">AgentAntibody: An Adaptive Immune System for Defending LLM Agents against Prompt Injection</span>
-    <p class="hp-paper__authors"><span class="hp-me">Shihao Weng</span>, Yang Feng*, Xiaofei Xie, Jiongchi Yu</p>
-    <p class="hp-paper__meta"><span class="hp-venue hp-venue--preprint">arXiv preprint</span><span class="hp-paper__links"><a href="https://arxiv.org/abs/2608.04053" rel="external"><i class="fas fa-file-alt" aria-hidden="true"></i>paper</a></span></p>
   </li>
   <li class="hp-paper">
     <span class="hp-paper__title">ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection</span>
