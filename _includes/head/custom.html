@@ -8,8 +8,15 @@
 <meta name="theme-color" content="#fcfcfa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
 
-<!-- fonts (Exo is imported in main.scss) -->
+<!-- fonts: @font-face lives in main.scss. Preload every weight the page uses, so
+     they download alongside main.css instead of after it; otherwise text first
+     paints in a fallback face and visibly swaps (font-display: swap). Inter 700
+     is declared but unused, so it is not preloaded. -->
 <link rel="preload" href="{{ '/assets/fonts/inter-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/inter-500.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/inter-600.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/exo-500.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/exo-600.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/exo-700.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
 <!-- early theme bootstrap (before paint to avoid flash) -->
