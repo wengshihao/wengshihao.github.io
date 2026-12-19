@@ -7,7 +7,17 @@
   <li class="hp-paper">
     <span class="hp-paper__title">AgentAntibody: An Adaptive Immune System for Defending LLM Agents against Prompt Injection</span>
     <p class="hp-paper__authors"><span class="hp-me">Shihao Weng</span>, Yang Feng*, Xiaofei Xie, Jiongchi Yu</p>
-    <p class="hp-paper__meta"><span class="hp-venue">AAAI 2027</span><span class="hp-venue__full">AAAI Conference on Artificial Intelligence</span><span class="hp-paper__links"><a href="https://arxiv.org/abs/2608.04053" rel="external"><i class="fas fa-file-alt" aria-hidden="true"></i>paper</a></span></p>
+    <p class="hp-paper__meta"><span class="hp-venue">AAAI 2027</span><span class="hp-venue__full">AAAI Conference on Artificial Intelligence</span><span class="hp-paper__links"><a href="https://arxiv.org/abs/2608.04053" rel="external"><i class="fas fa-file-alt" aria-hidden="true"></i>paper</a><a href="https://github.com/wengshihao/AgentAntibody" rel="external"><i class="fab fa-github" aria-hidden="true"></i>code</a></span></p>
+  </li>
+  <li class="hp-paper">
+    <span class="hp-paper__title">LIGER: Debugging Code Transformers Against Identifier Renaming Attacks</span>
+    <p class="hp-paper__authors"><span class="hp-me">Shihao Weng</span>, Yang Feng*, Xiaoyuan Li, Xiaofei Xie, Lange Zhang, Wenbin Guo, Lu Ma, Xin Li, Jia Liu</p>
+    <p class="hp-paper__meta"><span class="hp-venue">ICSE 2027</span><span class="hp-venue__full">IEEE/ACM International Conference on Software Engineering</span></p>
+  </li>
+  <li class="hp-paper">
+    <span class="hp-paper__title">Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems</span>
+    <p class="hp-paper__authors"><span class="hp-me">Shihao Weng</span>, Jiongchi Yu, Yang Feng*, Jinyang Liu, Zhihan Jiang, Xinfeng Li, Yang Liu, Michael R. Lyu</p>
+    <p class="hp-paper__meta"><span class="hp-venue hp-venue--preprint">arXiv preprint</span><span class="hp-paper__links"><a href="https://arxiv.org/abs/2612.27806" rel="external"><i class="fas fa-file-alt" aria-hidden="true"></i>paper</a><a href="https://github.com/logpai/loghub-3.0" rel="external"><i class="fab fa-github" aria-hidden="true"></i>code</a></span></p>
   </li>
 </ol>
 </div>
