@@ -334,7 +334,7 @@ strong { color: var(--hp-ink); font-weight: 600; }
    ========================================================================== */
 
 .hp-section {
-  margin-top: 72px;
+  margin-top: 56px;
   scroll-margin-top: 32px;
 }
 
@@ -444,28 +444,28 @@ strong { color: var(--hp-ink); font-weight: 600; }
    Publications
    ========================================================================== */
 
-.hp-year {
-  display: grid;
-  grid-template-columns: 104px minmax(0, 1fr);
-  gap: 20px;
-}
-
-.hp-year + .hp-year {
-  margin-top: 10px;
-  padding-top: 14px;
-  border-top: 1px dashed var(--hp-line);
-}
+/* Year groups: the year sits above its papers as a small label trailed by a
+   hairline, and the papers run full width (the common layout on researcher
+   homepages; a year-only left column left most of the gutter empty). */
+.hp-year + .hp-year { margin-top: 22px; }
 
 .hp-year__label {
-  position: sticky;
-  top: 28px;
-  align-self: start;
-  padding-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 2px;
   color: var(--hp-muted);
   font-family: var(--hp-display);
   font-size: 15px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+}
+
+.hp-year__label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--hp-line);
 }
 
 .page__content .hp-papers {
@@ -568,7 +568,7 @@ strong { color: var(--hp-ink); font-weight: 600; }
   flex-wrap: wrap;
   align-items: center;
   gap: 6px 22px;
-  margin-top: 88px;
+  margin-top: 64px;
   padding-top: 18px;
   color: var(--hp-muted);
   border-top: 1px solid var(--hp-line);
@@ -673,7 +673,7 @@ strong { color: var(--hp-ink); font-weight: 600; }
   .page__content .hp-name { font-size: 34px; }
   .hp-name__zh { display: block; margin: 6px 0 0; font-size: .5em; }
 
-  .hp-section { margin-top: 56px; }
+  .hp-section { margin-top: 48px; }
 
   .page__content .hp-vm__head { font-size: 19px; }
 
@@ -685,13 +685,6 @@ strong { color: var(--hp-ink); font-weight: 600; }
     grid-template-columns: 72px minmax(0, 1fr);
     gap: 14px;
   }
-
-  .hp-year {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
-  }
-
-  .hp-year__label { position: static; padding-top: 4px; }
 }
 
 @media print {
